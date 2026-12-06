@@ -107,4 +107,4 @@ With the core regulator verified on the bench, the next step is adding the bridg
 
 ---
 
-*Source files for this project. The files in this repository are the source of truth — open them in the tool listed above to inspect or edit the design.*
+*Source files for this project. The files in this repository are the source of truth. Open them in the tool listed above to inspect or edit the design.*
